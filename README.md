@@ -1,22 +1,24 @@
 # Hi, I'm Emmanuel Hesry 👋
 
-Full-stack web developer with 20+ years of professional experience.
+Senior Full Stack Developer with 35 years in IT, including 25 years in web development.
 
-I am currently looking for a stable and collaborative work environment, where people move forward together: learning, sharing knowledge, challenging ideas, and building for the long term.
+I work on evolving, maintaining and taking over business applications, from analysing the existing system to going live. Java has been part of my work since 2003, from banking and insurance to public services, where I currently migrate Java applications to Java 21.
 
-Based near Nantes, France — available immediately.
+I'm looking for Java / Angular projects where I can take on a lead developer role, with teams that build for the long term: learning, sharing knowledge, challenging ideas.
+
+Based near Nantes, France. Open to on-site, hybrid or fully remote work. Available from April 2027.
 
 ## 🎯 Positioning
 
-- Current focus: **Java 25, Spring Boot 3, Angular 20/21**
-- Strong web development background, with long-term experience in **PHP, Laravel and WordPress**
-- Interested in maintainable software: REST APIs, security, testing, CI/CD, Docker, documentation, and deployment
+- Current focus: **Java 25, Spring Boot 3 and 4, Angular 20 and 22**
+- In 2026, completing the **Software Development Expert** degree (Master's level, OpenClassrooms), Lead Developer Java Angular track
+- Interested in maintainable software: REST APIs, security, testing, CI/CD, Docker, documentation and deployment
 
-## 🚀 Featured Recent Project
+## 🚀 Featured Project
 
 ### Spring Boot REST API Demo
 
-Full-stack project built to demonstrate a modern Java / Angular stack, with practical attention to quality, security, and deployment.
+Full stack application designed and taken to production on my own, to show a delivery-oriented approach beyond a technical exercise.
 
 👉 Repository: https://github.com/manooweb/springboot-rest-api-demo<br>
 🌐 Demo: https://projects.manooweb.fr<br>
@@ -27,16 +29,32 @@ Concrete technical points:
 
 - **Spring Boot 3.5 / Java 25** backend: REST API, Spring Security, JPA/Hibernate, Flyway, PostgreSQL
 - **JWT authentication in HttpOnly / Secure / SameSite=Strict cookies**, with CSRF protection for browser-based requests
-- **Angular 20 standalone** frontend with Angular Material, routing, forms, i18n, and session handling
+- **Angular 20 standalone** frontend with Angular Material, routing, forms, i18n and session handling
 - Backend tests with JUnit/Spring Security, frontend tests with Karma/Jasmine, API E2E scenarios with Bruno
 - Automated quality workflow: GitHub Actions, Spotless, ESLint, Prettier, JaCoCo, SonarCloud
-- Docker deployment on an OVHcloud VPS with Traefik, Let's Encrypt HTTPS, Nginx, PostgreSQL, and Flyway migrations
+- Docker deployment on an OVHcloud VPS with Traefik, Let's Encrypt HTTPS, Nginx, PostgreSQL and Flyway migrations
 - Additional documented deployments on GCP, AWS and Azure
+
+## 🎓 Training Projects (OpenClassrooms, 2026)
+
+- **MDD, a social network for developers**<br>
+  Full stack MVP from design to documentation, over 80% test coverage checked on every build.<br>
+  Java 25, Spring Boot 4.1, Angular 22, PrimeNG, Tailwind, Vitest, Cypress<br>
+  https://github.com/manooweb/projet5-mdd
+
+- **Yoga Studio, taking over an existing application**<br>
+  Front and back refactoring, unit, integration and E2E tests over 80% coverage.<br>
+  Java 21, Spring Boot 3.5, Angular 19, Jest, Cypress<br>
+  https://github.com/manooweb/projet4-fullstack
+
+- **Docker CI/CD pipelines**<br>
+  Multi-stage images, Docker Compose, reusable GitHub Actions workflow, GHCR, semantic-release.<br>
+  https://github.com/manooweb/projet6-front and https://github.com/manooweb/projet6-back
 
 ## 📌 Other Projects
 
 - **Java Foundations**<br>
-  Structured practice around modern Java, Maven, and testing.<br>
+  Structured practice around modern Java, Maven and testing.<br>
   https://github.com/manooweb/java-foundations
 
 - **Java CLI Data Tool**<br>
@@ -50,27 +68,22 @@ I document practical maintenance and migration work around my projects:
 - **Migrating a Spring Boot demo app from Java 21 to Java 25**<br>
   https://manooweb.fr/migration-java-21-java-25-spring-boot/
 
-
-- **Upcoming:** migration to Spring Boot 4
-
-- **Upcoming:** migration from Angular 20 to Angular 21
-
-I also wrote about maintaining my WordPress site with a Git-based workflow, without FTP or direct production updates:<br>
-https://manooweb.fr/maintenir-wordpress-avec-git-entre-local-et-production/
+- **Maintaining my WordPress site with a Git-based workflow**, without FTP or direct production updates<br>
+  https://manooweb.fr/maintenir-wordpress-avec-git-entre-local-et-production/
 
 ## 🛠️ Tech Stack
 
-**Backend**<br>
-Java 25 · Spring Boot 3 · REST APIs · Spring Security · JPA/Hibernate · PHP · Laravel 12 · WordPress
-
-**Frontend**<br>
-Angular 20/21 · TypeScript · Angular Material · i18n · React
+**Java / Angular**<br>
+Java 21 and 25, Spring Boot 3 and 4, Spring Security, JPA/Hibernate, REST APIs, Angular 20 and 22, TypeScript, RxJS, Angular Material, PrimeNG
 
 **Data & infra**<br>
-PostgreSQL · MariaDB · Docker · Linux · OVHcloud · o2switch
+PostgreSQL, Oracle, MariaDB, Docker, Linux, OVHcloud
 
 **Quality & CI/CD**<br>
-JUnit · Karma/Jasmine · Bruno · Playwright · GitHub Actions · Maven · npm · Composer · SonarCloud · PHPStan
+JUnit 5, Mockito, Vitest, Cypress, Bruno, SonarCloud, GitHub Actions, GitLab, Maven
+
+**Also practised**<br>
+PHP, Laravel, WordPress, React
 
 ## 🏃 Endurance Running
 
